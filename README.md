@@ -25,7 +25,7 @@ Mac y Linux con un navegador actualizado.
 
 ## Primeros pasos
 
-- **Arriba, dos pestañas:** *Superficies* (hojas planas y la cinta de Möbius) y
+- **Arriba, dos pestañas:** *Superficies* (hojas planas, cinta de Möbius y botella de Klein) y
   *Volúmenes* (cubo, prismas, cilindro, esfera, toroide).
 - **Mover la vista:** con el mouse, arrastrar para girar, la rueda para acercar, el botón
   derecho para desplazar. En el celular o la tableta: un dedo gira, dos dedos acercan y
@@ -36,10 +36,11 @@ Mac y Linux con un navegador actualizado.
 - **La barra t** va de la forma original (0) a la deformada (1): muestra que el cambio es
   continuo. **Animar** la recorre sola.
 - **✋ Tirar:** arrastrar una zona de la superficie con el mouse, como si fuera goma.
-- **Ejemplos:** cubo y esfera, taza y rosquilla, cinta de Möbius, abanico y otros, listos
-  para mirar.
-- **Operaciones NO topológicas** (en rojo, solo en Volúmenes): perforar y cortar. Son las
-  que sí cambian la topología; el panel avisa cuando eso pasa.
+- **Ejemplos:** cubo y esfera, taza y rosquilla, cinta de Möbius, cortar la cinta de Möbius,
+  botella de Klein, abanico y otros, listos para mirar.
+- **Operaciones NO topológicas** (en rojo): perforar y cortar en *Volúmenes*, y **cortar por el
+  medio** en la cinta de Möbius. Son las que sí cambian la topología; el panel avisa cuando eso
+  pasa (y también avisa si una deformación hace que la superficie se cruce consigo misma).
 - **Deshacer / Rehacer** en la cabecera.
 - **Guardar / Recuperar** en la cabecera: «Guardar» guarda la figura como está (el cuerpo con
   sus operaciones, fuerzas y tirones) con el nombre que elijas; «Recuperar» la vuelve a poner.
